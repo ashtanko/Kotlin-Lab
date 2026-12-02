@@ -20866,6 +20866,7 @@ public final class dev/shtanko/github/GithubClient {
 }
 
 public final class dev/shtanko/github/data/cache/InMemoryNetworkResponseCache : dev/shtanko/github/data/cache/NetworkResponseCache {
+	public fun <init> ()V
 	public synthetic fun <init> (JILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public synthetic fun <init> (JLkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public fun clear ()V
