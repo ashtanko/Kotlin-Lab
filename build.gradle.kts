@@ -25,7 +25,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath("com.google.guava:guava:33.6.0-jre")
+        classpath("com.google.guava:guava:33.7.2-jre")
     }
 }
 
@@ -33,7 +33,7 @@ buildscript {
 plugins {
     application
     jacoco
-    id("org.jetbrains.kotlinx.binary-compatibility-validator") version "0.18.1"
+    id("org.jetbrains.kotlinx.binary-compatibility-validator") version "0.18.2"
     idea
     alias(libs.plugins.kt.jvm)
     alias(libs.plugins.detekt)
@@ -360,9 +360,9 @@ dependencies {
         implementation(jsoup)
         implementation("com.google.protobuf:protobuf-java:4.36.2")
         implementation("com.google.protobuf:protobuf-kotlin-lite:4.36.2")
-        implementation("io.grpc:grpc-stub:1.85.1")
-        implementation("io.grpc:grpc-protobuf:1.85.1")
-        implementation("com.google.guava:guava:33.6.0-jre")
+        implementation("io.grpc:grpc-stub:1.86.0")
+        implementation("io.grpc:grpc-protobuf:1.86.0")
+        implementation("com.google.guava:guava:33.7.2-jre")
 
 
         testImplementation(mockk)
@@ -388,7 +388,7 @@ dependencies {
         testImplementation(turbine)
         testImplementation(truth)
     }
-    implementation("org.xerial:sqlite-jdbc:3.53.2.0")
+    implementation("org.xerial:sqlite-jdbc:3.54.1.0")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit")
 }
 
