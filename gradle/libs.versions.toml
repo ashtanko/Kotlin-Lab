@@ -44,7 +44,7 @@ protoc = "4.36.2"            # https://mvnrepository.com/artifact/com.google.pro
 jsoup = "1.24.1"             # https://jsoup.org/
 
 # --- Dependency Injection ---
-dagger = "2.60.1"              # https://dagger.dev
+dagger = "2.61"              # https://dagger.dev
 
 # --- Logging ---
 slf4j = "2.0.20"              # https://www.slf4j.org TODO remove
